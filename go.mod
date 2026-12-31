@@ -1,6 +1,6 @@
 module github.com/shufo/gh-pr-stats
 
-go 1.23.2
+go 1.25.0
 
 require github.com/cli/go-gh/v2 v2.12.1
 
@@ -40,6 +40,6 @@ require (
 	golang.org/x/exp v0.0.0-20241217172543-b2144cdd0a67
 	golang.org/x/sys v0.31.0 // indirect
 	golang.org/x/term v0.30.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
